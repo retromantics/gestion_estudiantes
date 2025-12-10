@@ -11,10 +11,27 @@ Aplicación web de ejemplo para realizar operaciones CRUD sobre la entidad `Estu
 - Visualizar lista completa de estudiantes.
 - Buscar estudiantes por nombre o curso.
 
-## Tecnologías utilizadas
-- [Lenguaje/Framework del backend: PHP / Node.js / etc.]
-- [Base de datos: MySQL / SQLite / MongoDB / etc.]
-- HTML, CSS, JavaScript
+## ✅ Tecnologías utilizadas en el proyecto
+
+- **Lenguaje backend:** Java. 
+- **Servidor / framework web:** Servlets + JSP (Java EE / Jakarta EE). 
+- **Modelo de acceso a datos (DAO):** Usa un patrón DAO para interacción con la base de datos.
+- **Base de datos:** MySQL.
+- **Base de datos — configuración / driver:** Usa driver JDBC de MySQL (`mysql‑connector-java`). 
+- **Estructura de proyecto estándar Java web:** carpetas `src/main/java` para código Java, y `src/main/webapp/` para JSPs y `web.xml` de configuración. 
+- **Vista / interfaz web:** HTML + JSP . 
+
+---
+
+## 🧮 Dependencias / Requisitos de ejecución
+
+Para ejecutar el proyecto se necesita:
+
+- **JDK 8 o superior.**
+- **Servidor compatible con Servlets/JSP:** por ejemplo Apache Tomcat (versión 8, 9 o 10 según configuración). 
+- **MySQL** (u otra base de datos si adaptas URL/driver). 
+- **Conector JDBC para MySQL** incluido en el classpath (por ejemplo, dentro de `WEB-INF/lib` si no usas Maven). 
+
 
 
 ## Estructura del proyecto
