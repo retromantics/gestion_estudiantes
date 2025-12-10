@@ -4,6 +4,19 @@
 
 Aplicación web de ejemplo para realizar operaciones CRUD sobre la entidad `Estudiante`. Usa JSP para las vistas, Servlets para controladores y un DAO para acceso a MySQL.
 
+## Funcionalidades
+- Registrar nuevos estudiantes con nombre, apellido, correo y curso.
+- Editar información de estudiantes existentes.
+- Eliminar estudiantes.
+- Visualizar lista completa de estudiantes.
+- Buscar estudiantes por nombre o curso.
+
+## Tecnologías utilizadas
+- [Lenguaje/Framework del backend: PHP / Node.js / etc.]
+- [Base de datos: MySQL / SQLite / MongoDB / etc.]
+- HTML, CSS, JavaScript
+
+
 ## Estructura del proyecto
 
 - `src/main/java/com/gestion_estudiantes/models` - Clase `Estudiante`.
